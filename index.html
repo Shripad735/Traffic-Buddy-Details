@@ -1,0 +1,2776 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Traffic Buddy – Citizen-Police Traffic Initiative | Pimpri Chinchwad
+            Police
+        </title>
+        <meta
+            name="description"
+            content="Traffic Buddy is a WhatsApp-powered traffic reporting ecosystem for Pimpri Chinchwad Police, Maharashtra - empowering 13,000+ citizens to report traffic violations directly to police, with zero app downloads required."
+        />
+
+        <!-- Google Fonts: Inter + Poppins -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;600;700;800;900&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Tailwind CDN -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            inter: ["Inter", "sans-serif"],
+                            poppins: ["Poppins", "sans-serif"],
+                        },
+                    },
+                },
+            };
+        </script>
+
+        <!-- External CSS -->
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body
+        class="font-inter bg-slate-50 text-slate-900"
+        style="padding-top: 72px"
+    >
+        <!-- =====================================================================
+       NAV - fixed, white, shadow
+  ====================================================================== -->
+        <nav
+            class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm border-b border-slate-100"
+        >
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-[72px]">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl leading-none">🚦</span>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span
+                                class="font-poppins font-extrabold text-slate-900 text-lg leading-tight"
+                                >Traffic Buddy</span
+                            >
+                            <span
+                                class="text-xs bg-blue-100 text-blue-700 px-2.5 py-0.5 rounded-full font-bold tracking-wide"
+                                >PCPC Initiative</span
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Desktop Nav Links -->
+                    <div class="hidden md:flex items-center gap-7">
+                        <a
+                            href="#story"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >Story</a
+                        >
+                        <a
+                            href="#how-it-works"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >How It Works</a
+                        >
+                        <a
+                            href="#impact"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >Impact</a
+                        >
+                        <a
+                            href="#recognition"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >Recognition</a
+                        >
+                        <a
+                            href="#media"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >Media</a
+                        >
+                        <a
+                            href="#technical"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >Technical</a
+                        >
+                        <a
+                            href="#team"
+                            class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                            >Team</a
+                        >
+                    </div>
+
+                    <!-- Mobile Hamburger -->
+                    <button
+                        id="mob-btn"
+                        class="md:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors"
+                        aria-label="Open menu"
+                    >
+                        <svg
+                            class="w-6 h-6 text-slate-700"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"
+                            />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div
+                id="mob-menu"
+                class="hidden md:hidden bg-white border-t border-slate-100"
+            >
+                <div class="flex flex-col px-4 pb-5 pt-3 gap-1">
+                    <a
+                        href="#story"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >Story</a
+                    >
+                    <a
+                        href="#how-it-works"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >How It Works</a
+                    >
+                    <a
+                        href="#impact"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >Impact</a
+                    >
+                    <a
+                        href="#recognition"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >Recognition</a
+                    >
+                    <a
+                        href="#media"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >Media</a
+                    >
+                    <a
+                        href="#technical"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >Technical</a
+                    >
+                    <a
+                        href="#team"
+                        class="py-2.5 px-3 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all"
+                        >Team</a
+                    >
+                </div>
+            </div>
+        </nav>
+
+        <!-- =====================================================================
+       SECTION 1 - HERO
+  ====================================================================== -->
+        <section class="hero-gradient pt-28 pb-0 relative">
+            <div class="hero-dots"></div>
+
+            <div
+                class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
+            >
+                <!-- Live Badge -->
+                <div class="flex justify-center mb-6 reveal">
+                    <span class="live-badge">
+                        <span class="live-dot"></span>
+                        Live &amp; Operational &nbsp;·&nbsp; Pimpri Chinchwad
+                        Police Initiative
+                    </span>
+                </div>
+
+                <!-- H1 -->
+                <h1
+                    class="font-poppins font-black text-6xl sm:text-7xl md:text-8xl leading-none mb-5 reveal gradient-text"
+                    style="-webkit-text-fill-color: transparent"
+                >
+                    Traffic Buddy
+                </h1>
+
+                <!-- Subtitle -->
+                <p
+                    class="font-poppins font-bold text-xl sm:text-2xl md:text-3xl text-slate-700 mb-5 reveal"
+                >
+                    Revolutionizing Citizen-Police Interaction for Pimpri
+                    Chinchwad
+                </p>
+
+                <!-- Description -->
+                <p
+                    class="max-w-2xl mx-auto text-slate-600 text-base sm:text-lg leading-relaxed mb-12 reveal"
+                >
+                    A WhatsApp-powered ecosystem empowering
+                    <strong>13,000+ citizens</strong> to directly report traffic
+                    violations to Pimpri Chinchwad Police , transforming a
+                    paper-heavy manual process into a real-time digital
+                    pipeline.
+                </p>
+
+                <!-- Stat Cards -->
+                <div
+                    class="grid grid-cols-2 md:grid-cols-4 gap-5 max-w-4xl mx-auto mb-12 reveal"
+                >
+                    <!-- Requests -->
+                    <div class="hero-stat-card">
+                        <div
+                            class="stat-val"
+                            style="color: #f59e0b"
+                            data-target="13000"
+                            data-suffix="+"
+                        >
+                            0+
+                        </div>
+                        <div class="stat-lbl">Public Requests</div>
+                    </div>
+                    <!-- Divisions -->
+                    <div class="hero-stat-card">
+                        <div class="stat-val" data-target="14">0</div>
+                        <div class="stat-lbl">Traffic Divisions</div>
+                    </div>
+                    <!-- Status -->
+                    <div class="hero-stat-card">
+                        <div
+                            class="stat-val flex items-center justify-center gap-2"
+                            style="color: #10b981"
+                        >
+                            Live
+                            <span
+                                class="live-dot"
+                                style="width: 10px; height: 10px"
+                            ></span>
+                        </div>
+                        <div class="stat-lbl">Platform Status</div>
+                    </div>
+                    <!-- Downloads -->
+                    <div class="hero-stat-card">
+                        <div class="stat-val" style="color: #1d4ed8">Zero</div>
+                        <div class="stat-lbl">App Downloads Needed</div>
+                    </div>
+                </div>
+
+                <!-- Tag Pills -->
+                <div class="flex flex-wrap justify-center gap-3 mb-16 reveal">
+                    <div
+                        class="flex items-center gap-2 bg-white border border-slate-200 rounded-full px-5 py-2.5 shadow-sm"
+                    >
+                        <span>🏛️</span>
+                        <span class="text-sm font-semibold text-slate-700"
+                            >Pimpri Chinchwad Police</span
+                        >
+                    </div>
+                    <div
+                        class="flex items-center gap-2 bg-white border border-slate-200 rounded-full px-5 py-2.5 shadow-sm"
+                    >
+                        <span>🎓</span>
+                        <span class="text-sm font-semibold text-slate-700"
+                            >MIT Academy of Engineering, Pune</span
+                        >
+                    </div>
+                    <div
+                        class="flex items-center gap-2 bg-white border border-slate-200 rounded-full px-5 py-2.5 shadow-sm"
+                    >
+                        <span>🏆</span>
+                        <span class="text-sm font-semibold text-slate-700"
+                            >Honoured by Chief Minister of Maharashtra</span
+                        >
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wave Divider (hero → white) -->
+            <div
+                class="relative z-10 overflow-hidden leading-none"
+                style="margin-bottom: -2px"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 1440 72"
+                    preserveAspectRatio="none"
+                    style="display: block; width: 100%; height: 72px"
+                >
+                    <path
+                        d="M0,36 C240,72 480,0 720,36 C960,72 1200,0 1440,36 L1440,72 L0,72 Z"
+                        fill="#ffffff"
+                    />
+                </svg>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 2 - THE STORY
+  ====================================================================== -->
+        <section id="story" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Two-column: text left, image right -->
+                <div class="grid md:grid-cols-2 gap-14 items-center mb-20">
+                    <!-- LEFT TEXT -->
+                    <div class="reveal from-left">
+                        <div class="section-badge">🌱 The Beginning</div>
+                        <h2 class="section-title text-4xl md:text-5xl mb-6">
+                            A Smarter City Starts With a Bold Vision
+                        </h2>
+                        <div class="space-y-5 text-slate-600 leading-relaxed">
+                            <p>
+                                The idea was born with
+                                <strong class="text-slate-800"
+                                    >DCP Bapu Bangar</strong
+                                >
+                                of Pimpri Chinchwad Police , a forward-thinking
+                                officer who envisioned a city where citizens
+                                could report traffic violations as easily as
+                                sending a WhatsApp message, without phone queues
+                                or physical visits to police stations.
+                            </p>
+                            <p>
+                                This vision found its institutional champion in
+                                <strong class="text-slate-800"
+                                    >Dr. Mahesh Goudar</strong
+                                >, Director of MIT Academy of Engineering, Pune,
+                                who brought academic expertise and support to
+                                the table. The initiative was backed at the
+                                highest levels by
+                                <strong class="text-slate-800"
+                                    >Commissioner of Police Vinoy Choubey
+                                    IPS</strong
+                                >
+                                and the Government of Maharashtra.
+                            </p>
+                            <p>
+                                Under the expert mentorship of
+                                <strong class="text-slate-800"
+                                    >Dr. Vaishali Wangikar</strong
+                                >
+                                (HOD, CSE Data Science, MIT-AOE), the complete
+                                backend architecture was designed and built from
+                                the ground up - turning a whiteboard sketch into
+                                a live platform serving thousands of Pimpri
+                                Chinchwad residents.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT PHOTO -->
+                    <div class="reveal from-right">
+                        <div class="photo-frame">
+                            <img
+                                src="Images/TheInitiationOfProject.jpg"
+                                alt="The Initiation Meeting of Traffic Buddy Project"
+                            />
+                            <div class="photo-overlay">
+                                <p class="text-sm leading-relaxed">
+                                    📅 <strong>The Founding Meeting</strong> —
+                                    DCP Bapu Bangar, Dr. Mahesh Goudar, Dr.
+                                    Vaishali Wangikar, DCP Dr. Shivaji Pawar,
+                                    Shripad Khandare, Yash Gunjal and officials
+                                    chart the course of Traffic Buddy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The Problem Cards (full width, 3-col) -->
+                <div class="reveal">
+                    <div
+                        class="bg-red-50 border border-red-100 rounded-2xl p-8"
+                    >
+                        <h3
+                            class="font-poppins font-bold text-xl text-slate-800 mb-6 text-center"
+                        >
+                            🚦 The Problem We Set Out to Solve
+                        </h3>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <!-- Problem 1 -->
+                            <div
+                                class="bg-white rounded-xl p-6 border border-red-100 shadow-sm"
+                            >
+                                <div class="text-3xl mb-3">📞</div>
+                                <h4
+                                    class="font-poppins font-bold text-slate-800 mb-2"
+                                >
+                                    No Easy Reporting
+                                </h4>
+                                <p
+                                    class="text-sm text-slate-600 leading-relaxed"
+                                >
+                                    Traditional mechanisms were phone queues,
+                                    long waits, and impractical processes that
+                                    discouraged citizens from reporting
+                                    violations at all.
+                                </p>
+                            </div>
+                            <!-- Problem 2 -->
+                            <div
+                                class="bg-white rounded-xl p-6 border border-red-100 shadow-sm"
+                            >
+                                <div class="text-3xl mb-3">📋</div>
+                                <h4
+                                    class="font-poppins font-bold text-slate-800 mb-2"
+                                >
+                                    Paper-Heavy Processes
+                                </h4>
+                                <p
+                                    class="text-sm text-slate-600 leading-relaxed"
+                                >
+                                    Police relied on manual registers and paper
+                                    forms to log complaints - impossible to
+                                    track, analyse, or act on at the scale of a
+                                    growing city.
+                                </p>
+                            </div>
+                            <!-- Problem 3 -->
+                            <div
+                                class="bg-white rounded-xl p-6 border border-red-100 shadow-sm"
+                            >
+                                <div class="text-3xl mb-3">📍</div>
+                                <h4
+                                    class="font-poppins font-bold text-slate-800 mb-2"
+                                >
+                                    No Location Verification
+                                </h4>
+                                <p
+                                    class="text-sm text-slate-600 leading-relaxed"
+                                >
+                                    Impossible to verify if a report came from
+                                    within the correct city jurisdiction - or to
+                                    route it automatically to the right
+                                    divisional team.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 3 - HOW IT WORKS
+  ====================================================================== -->
+        <section id="how-it-works" class="py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge">🗺️ Citizen Journey</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        Reporting a Violation Is as Easy as Sending a Message
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        No app downloads. No hotlines. No forms. Just WhatsApp —
+                        the one app everyone already has.
+                    </p>
+                </div>
+
+                <!-- Steps Grid - connecting line behind step numbers on desktop -->
+                <div class="relative reveal">
+                    <!-- Connecting line (desktop only) -->
+                    <div
+                        class="hidden md:block absolute left-[5%] right-[5%] h-0.5 bg-blue-100 z-0"
+                        style="top: 46px"
+                    ></div>
+
+                    <div
+                        class="grid grid-cols-1 md:grid-cols-5 gap-6 relative z-10"
+                    >
+                        <!-- Step 1 -->
+                        <div
+                            class="card p-6 flex flex-col items-center text-center"
+                        >
+                            <div class="step-num mb-4 z-10 relative">1</div>
+                            <div class="text-2xl mb-2">💬</div>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 mb-2 text-sm"
+                            >
+                                Open WhatsApp
+                            </h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Message the official Traffic Buddy number. No
+                                account, no password - type 'Hi' to begin.
+                            </p>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div
+                            class="card p-6 flex flex-col items-center text-center"
+                        >
+                            <div class="step-num mb-4 z-10 relative">2</div>
+                            <div class="text-2xl mb-2">📋</div>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 mb-2 text-sm"
+                            >
+                                Choose Report Type
+                            </h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Select from Traffic Violation, Accident,
+                                Congestion, or Infrastructure Issue from the
+                                guided bot menu.
+                            </p>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div
+                            class="card p-6 flex flex-col items-center text-center"
+                        >
+                            <div class="step-num mb-4 z-10 relative">3</div>
+                            <div class="text-2xl mb-2">🔗</div>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 mb-2 text-sm"
+                            >
+                                Receive a Secure Link
+                            </h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                The bot generates a one-time secure web link
+                                valid for only 5 minutes, exclusively for your
+                                session.
+                            </p>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div
+                            class="card p-6 flex flex-col items-center text-center"
+                        >
+                            <div class="step-num mb-4 z-10 relative">4</div>
+                            <div class="text-2xl mb-2">📸</div>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 mb-2 text-sm"
+                            >
+                                Capture a Geotagged Photo
+                            </h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                The mini web app captures your GPS location with
+                                the photo, verifies you're within city limits,
+                                and compresses the image - all automatically.
+                            </p>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div
+                            class="card p-6 flex flex-col items-center text-center"
+                        >
+                            <div class="step-num mb-4 z-10 relative">5</div>
+                            <div class="text-2xl mb-2">✅</div>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 mb-2 text-sm"
+                            >
+                                Submit &amp; Track in Real Time
+                            </h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Your report is instantly routed to the correct
+                                traffic division. You receive live WhatsApp
+                                notifications as officers review, act on, and
+                                resolve your ticket.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 4 - KEY FEATURES
+  ====================================================================== -->
+        <section id="features" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge amber">✨ Capabilities</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        Built for Real Cities, Real People
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        Every feature was designed with one goal: make it dead
+                        simple for citizens and powerful enough for law
+                        enforcement.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6 reveal">
+                    <!-- Feature 1 -->
+                    <div class="card p-7">
+                        <div class="text-3xl mb-4">📱</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-2"
+                        >
+                            No App Download Required
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Everything works through WhatsApp and lightweight
+                            web links. Citizens don't need to install anything
+                            new.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="card p-7">
+                        <div class="text-3xl mb-4">📍</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-2"
+                        >
+                            GPS-Verified &amp; Geofenced Reports
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Every report is stamped with GPS coordinates
+                            validated against the city's 14 traffic division
+                            boundaries - no spam, no out-of-jurisdiction noise.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="card p-7">
+                        <div class="text-3xl mb-4">🔔</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-2"
+                        >
+                            Real-Time WhatsApp Notifications
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Citizens are proactively updated via WhatsApp as
+                            their report moves through Pending → In Progress →
+                            Resolved.
+                        </p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="card p-7">
+                        <div class="text-3xl mb-4">🔄</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-2"
+                        >
+                            Multi-Status Tracking
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Reports pass through transparent statuses (Pending →
+                            In Progress → Resolved / Rejected), giving both
+                            citizens and officers full visibility.
+                        </p>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="card p-7">
+                        <div class="text-3xl mb-4">🤝</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-2"
+                        >
+                            Volunteer Onboarding
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Citizens can apply as Traffic Volunteers through the
+                            platform, complete with background check workflows
+                            and ID document uploads.
+                        </p>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="card p-7">
+                        <div class="text-3xl mb-4">📧</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-2"
+                        >
+                            Cross-Department Forwarding
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Officers can instantly forward issues like road
+                            damage to municipal bodies (PWD, NHAI) via
+                            automated, formatted emails - eliminating manual
+                            coordination.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 5 - LIVE IMPACT (navy)
+  ====================================================================== -->
+        <section id="impact" class="impact-bg py-24">
+            <div
+                class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
+            >
+                <div class="reveal">
+                    <!-- Badge -->
+                    <div
+                        class="inline-flex items-center gap-2 bg-white bg-opacity-10 border border-white border-opacity-20 text-white text-xs font-bold tracking-widest uppercase px-4 py-2 rounded-full mb-6"
+                    >
+                        📈 By the Numbers
+                    </div>
+
+                    <h2
+                        class="font-poppins font-extrabold text-4xl md:text-5xl text-white mb-4"
+                    >
+                        The Platform Is Live. The Numbers Speak.
+                    </h2>
+                    <p
+                        class="text-blue-200 text-lg max-w-2xl mx-auto mb-14 leading-relaxed"
+                    >
+                        Traffic Buddy isn't a pilot project - it's an active,
+                        operational platform with real cases being resolved by
+                        real officers, every single day.
+                    </p>
+
+                    <!-- Impact Cards Grid -->
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mb-10"
+                    >
+                        <!-- Card 1 -->
+                        <div class="impact-card reveal">
+                            <div
+                                class="font-poppins font-black text-5xl text-amber-400 mb-3"
+                                data-target="13000"
+                                data-suffix="+"
+                            >
+                                0+
+                            </div>
+                            <div
+                                class="text-white font-semibold text-sm uppercase tracking-wider"
+                            >
+                                Public Requests Received
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="impact-card reveal">
+                            <div
+                                class="font-poppins font-black text-5xl text-green-400 mb-3"
+                                data-target="14"
+                            >
+                                0
+                            </div>
+                            <div
+                                class="text-white font-semibold text-sm uppercase tracking-wider"
+                            >
+                                Traffic Divisions Covered
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="impact-card reveal">
+                            <div
+                                class="font-poppins font-black text-5xl text-green-400 mb-3 flex items-center justify-center gap-3"
+                            >
+                                Active
+                                <span
+                                    class="live-dot"
+                                    style="
+                                        width: 12px;
+                                        height: 12px;
+                                        background: #4ade80;
+                                    "
+                                ></span>
+                            </div>
+                            <div
+                                class="text-white font-semibold text-sm uppercase tracking-wider"
+                            >
+                                Police Team Resolving Cases
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="impact-card reveal">
+                            <div
+                                class="font-poppins font-black text-5xl text-amber-400 mb-3"
+                                data-target="100"
+                                data-suffix="%"
+                            >
+                                0%
+                            </div>
+                            <div
+                                class="text-white font-semibold text-sm uppercase tracking-wider"
+                            >
+                                WhatsApp-Based - Zero App Downloads
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-blue-200 text-sm max-w-xl mx-auto">
+                        Supported by
+                        <strong class="text-white"
+                            >Commissioner of Police Vinoy Choubey IPS</strong
+                        >, Government of Maharashtra and the Pimpri Chinchwad
+                        Police Department.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 6 - OFFICIAL RECOGNITION
+  ====================================================================== -->
+        <section id="recognition" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge">🏆 Official Recognition</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        Honoured by the Chief Minister of Maharashtra
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        In recognition of their contribution to smart city
+                        governance and public safety, the Traffic Buddy team was
+                        officially felicitated by the Hon'ble Chief Minister of
+                        Maharashtra, Mr. Devendra Fadnavis Ji, at the launch of
+                        the Traffic Buddy initiative.
+                    </p>
+                </div>
+
+                <!-- CM Carousel -->
+                <div class="mb-16 reveal">
+                    <div class="carousel-wrap" id="cm-carousel">
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="c-slide active">
+                                <img
+                                    src="Images/FacilitationByCMOmyself.jpg"
+                                    alt="CM Devendra Fadnavis felicitating Shripad Khandare"
+                                />
+                                <div class="c-caption">
+                                    <p>
+                                        Chief Minister Mr. Devendra Fadnavis Ji
+                                        felicitating
+                                        <strong>Shripad Khandare</strong> (Lead
+                                        Developer &amp; Backend Architect) at
+                                        the official launch of the Traffic Buddy
+                                        Initiative.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="c-slide">
+                                <img
+                                    src="Images/FacilitationByCMOmaheshGoudarSir.jpeg"
+                                    alt="CM Devendra Fadnavis felicitating Dr. Mahesh Goudar"
+                                />
+                                <div class="c-caption">
+                                    <p>
+                                        Chief Minister Mr. Devendra Fadnavis Ji
+                                        felicitating
+                                        <strong>Dr. Mahesh Goudar</strong>
+                                        (Director, MIT Academy of Engineering,
+                                        Pune) - the academic visionary who
+                                        championed this initiative.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="c-slide">
+                                <img
+                                    src="Images/FacilitationByCMOVaishaliWangikarMam.jpeg"
+                                    alt="CM Devendra Fadnavis felicitating Dr. Vaishali Wangikar"
+                                />
+                                <div class="c-caption">
+                                    <p>
+                                        Chief Minister Mr. Devendra Fadnavis Ji
+                                        felicitating
+                                        <strong>Dr. Vaishali Wangikar</strong>
+                                        (HOD, CSE Data Science &amp; Chief
+                                        Project Guide, MIT-AOE) - the mentor who
+                                        steered the technical journey.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Slide 4 -->
+                            <div class="c-slide">
+                                <img
+                                    src="Images/FacilitationByCMOYashGunjal.jpeg"
+                                    alt="CM Devendra Fadnavis felicitating Yash Gunjal"
+                                />
+                                <div class="c-caption">
+                                    <p>
+                                        Chief Minister Mr. Devendra Fadnavis Ji
+                                        felicitating
+                                        <strong>Yash Gunjal</strong> (Project
+                                        Coordinator &amp; Police Liaison) at the
+                                        official launch.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prev / Next -->
+                        <button class="c-btn c-prev" aria-label="Previous">
+                            <svg
+                                class="w-5 h-5"
+                                fill="none"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2.5"
+                                    d="M15 19l-7-7 7-7"
+                                />
+                            </svg>
+                        </button>
+                        <button class="c-btn c-next" aria-label="Next">
+                            <svg
+                                class="w-5 h-5"
+                                fill="none"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2.5"
+                                    d="M9 5l7 7-7 7"
+                                />
+                            </svg>
+                        </button>
+
+                        <!-- Dots -->
+                        <div class="c-dots">
+                            <button
+                                class="c-dot active"
+                                aria-label="Slide 1"
+                            ></button>
+                            <button class="c-dot" aria-label="Slide 2"></button>
+                            <button class="c-dot" aria-label="Slide 3"></button>
+                            <button class="c-dot" aria-label="Slide 4"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Two-col: Photo left, text right -->
+                <div class="grid md:grid-cols-2 gap-12 items-start">
+                    <!-- Photo Frame -->
+                    <div class="reveal from-left">
+                        <div class="photo-frame">
+                            <img
+                                src="Images/IMG_5667.jpg"
+                                alt="Certificates of Appreciation"
+                            />
+                            <div class="photo-overlay">
+                                <p class="text-sm leading-relaxed">
+                                    🏅
+                                    <strong
+                                        >Certificates of Appreciation</strong
+                                    >
+                                    - Dr. Mahesh Goudar, Dr. Vaishali Wangikar,
+                                    Shripad Khandare, and Yash Gunjal receiving
+                                    official Certificates of Appreciation from
+                                    the Pimpri Chinchwad Police for their
+                                    contribution to Traffic Buddy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Text + Link Card -->
+                    <div class="reveal from-right space-y-6">
+                        <h3
+                            class="font-poppins font-bold text-2xl text-slate-800"
+                        >
+                            An Official Government Initiative
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Traffic Buddy is officially recognised and featured
+                            on the Pimpri Chinchwad Police Commissioner's
+                            website as a flagship Smart City initiative - a
+                            testament to its impact and government endorsement.
+                        </p>
+
+                        <!-- PCPC Link Card -->
+                        <a
+                            href="https://pcpc.gov.in/initiatives/685920024d4b585fc58db4a5"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex items-start gap-4 bg-white border border-blue-200 hover:border-blue-400 rounded-xl p-5 shadow-sm hover:shadow-md transition-all group"
+                        >
+                            <div class="text-3xl flex-shrink-0">🏛️</div>
+                            <div class="flex-1">
+                                <div
+                                    class="font-poppins font-bold text-slate-900 group-hover:text-blue-700 transition-colors"
+                                >
+                                    Official PCPC Initiative Page
+                                </div>
+                                <div class="text-sm text-slate-500 mt-1">
+                                    Government of Maharashtra
+                                </div>
+                                <div
+                                    class="mt-3 inline-flex items-center gap-1 text-blue-600 text-sm font-bold"
+                                >
+                                    View Official Page
+                                    <svg
+                                        class="w-4 h-4"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                            stroke-width="2"
+                                            d="M17 8l4 4m0 0l-4 4m4-4H3"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <p class="text-slate-600 leading-relaxed">
+                            The initiative was formally supported by the
+                            Commissioner of Police Pimpri Chinchwad,
+                            <strong>Mr. Vinoy Choubey IPS</strong>, and the
+                            entire traffic division infrastructure was made
+                            available for deployment and training.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 7 - IN THE FIELD
+  ====================================================================== -->
+        <section id="deployment" class="py-24 bg-blue-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge green">🚔 On the Ground</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        From Concept to Every Police Station
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        Building the platform was only half the battle.
+                        Deploying it across 14 traffic divisions required
+                        hands-on training sessions with hundreds of police
+                        officers.
+                    </p>
+                </div>
+
+                <!-- Two-col: carousel left, text right -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <!-- Training Carousel (LEFT) -->
+                    <div class="reveal from-left">
+                        <div class="carousel-wrap" id="training-carousel">
+                            <div class="carousel-inner">
+                                <!-- Slide 1 -->
+                                <div class="c-slide active">
+                                    <img
+                                        src="Images/Training01.jpg"
+                                        alt="Training session for Traffic Police"
+                                    />
+                                    <div class="c-caption">
+                                        <p>
+                                            Hands-on training session for Pimpri
+                                            Chinchwad Traffic Police officers on
+                                            using the Traffic Buddy dashboard.
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- Slide 2 -->
+                                <div class="c-slide">
+                                    <img
+                                        src="Images/Training02.jpg"
+                                        alt="Officers learning to manage reports"
+                                    />
+                                    <div class="c-caption">
+                                        <p>
+                                            Officers learning to manage, verify,
+                                            and resolve citizen-submitted
+                                            traffic reports through the
+                                            divisional dashboard.
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- Slide 3 -->
+                                <div class="c-slide">
+                                    <img
+                                        src="Images/Training03.jpg"
+                                        alt="Comprehensive onboarding across 14 divisions"
+                                    />
+                                    <div class="c-caption">
+                                        <p>
+                                            Comprehensive onboarding ensuring
+                                            smooth adoption of the platform
+                                            across all 14 traffic divisions.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Prev / Next -->
+                            <button class="c-btn c-prev" aria-label="Previous">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2.5"
+                                        d="M15 19l-7-7 7-7"
+                                    />
+                                </svg>
+                            </button>
+                            <button class="c-btn c-next" aria-label="Next">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2.5"
+                                        d="M9 5l7 7-7 7"
+                                    />
+                                </svg>
+                            </button>
+
+                            <!-- Dots -->
+                            <div class="c-dots">
+                                <button
+                                    class="c-dot active"
+                                    aria-label="Slide 1"
+                                ></button>
+                                <button
+                                    class="c-dot"
+                                    aria-label="Slide 2"
+                                ></button>
+                                <button
+                                    class="c-dot"
+                                    aria-label="Slide 3"
+                                ></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT TEXT -->
+                    <div class="reveal from-right">
+                        <h3
+                            class="font-poppins font-bold text-2xl text-slate-800 mb-6"
+                        >
+                            Hands-On Training Across All 14 Divisions
+                        </h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <span class="text-lg flex-shrink-0 mt-0.5"
+                                    >✅</span
+                                >
+                                <span class="text-slate-600 leading-relaxed"
+                                    >Conducted training session with traffic
+                                    officers and division administrators of all
+                                    14 divisions.</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-lg flex-shrink-0 mt-0.5"
+                                    >✅</span
+                                >
+                                <span class="text-slate-600 leading-relaxed"
+                                    >Provided Hands on Demo to officers on the
+                                    role-based dashboard :
+                                    <strong class="text-slate-800"
+                                        >Main Admin</strong
+                                    >
+                                    vs.
+                                    <strong class="text-slate-800"
+                                        >Division Admin</strong
+                                    >
+                                    workflows.</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-lg flex-shrink-0 mt-0.5"
+                                    >✅</span
+                                >
+                                <span class="text-slate-600 leading-relaxed"
+                                    >Covered report verification, status
+                                    updates, evidence review, and forwarding to
+                                    municipal departments.</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-lg flex-shrink-0 mt-0.5"
+                                    >✅</span
+                                >
+                                <span class="text-slate-600 leading-relaxed"
+                                    >Ensured officers could independently manage
+                                    the full report lifecycle
+                                    post-deployment.</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-lg flex-shrink-0 mt-0.5"
+                                    >✅</span
+                                >
+                                <span class="text-slate-600 leading-relaxed"
+                                    >The platform was handed over to the team
+                                    post-deployment; currently maintained by
+                                    <strong class="text-slate-800"
+                                        >Yashraj Ghule</strong
+                                    >
+                                    (Current Lead) and
+                                    <strong class="text-slate-800"
+                                        >Paras Satpute</strong
+                                    >
+                                    (UI/UX Lead).</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 8 - LEADERSHIP & SUPPORT
+  ====================================================================== -->
+        <section id="leadership" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge">🤝 Leadership</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        High-Level Meetings &amp; Institutional Support
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        Traffic Buddy had the backing of the highest offices in
+                        law enforcement and government.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 reveal">
+                    <!-- Photo 1 -->
+                    <div class="photo-frame">
+                        <img
+                            src="Images/PicWithCPandCMOSecrateryIAS.jpg"
+                            alt="Meeting with Commissioner of Police and CMO Secretary IAS"
+                        />
+                        <div class="photo-overlay">
+                            <p class="text-sm leading-relaxed">
+                                🤝 <strong>Meeting with Leadership</strong> —
+                                Shripad Khandare and Yash Gunjal with
+                                Commissioner of Police Vinoy Choubey IPS and CMO
+                                Secretary IAS Dr. Shrikar Pardeshi and IAS
+                                Vasant Pardeshi, discussing the Traffic Buddy
+                                Initiative.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 2 -->
+                    <div class="photo-frame">
+                        <img
+                            src="Images/myselfAndYashWithPoliceTrafficBuddyTeam.jpg"
+                            alt="Official Launch with Police Traffic Buddy Team"
+                        />
+                        <div class="photo-overlay">
+                            <p class="text-sm leading-relaxed">
+                                🚔 <strong>The Launch</strong> - Shripad
+                                Khandare and Yash Gunjal with the Pimpri
+                                Chinchwad Police Traffic Buddy Team at the
+                                official launch of the initiative.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 9 - MEDIA COVERAGE
+  ====================================================================== -->
+        <section id="media" class="py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge">📰 In the Spotlight</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        Traffic Buddy in the Media
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        The initiative garnered widespread media attention and
+                        public recognition across Maharashtra.
+                    </p>
+                </div>
+
+                <!-- YouTube Embed -->
+                <div class="max-w-4xl mx-auto mb-14 reveal">
+                    <div
+                        class="yt-wrap"
+                        id="yt-container"
+                        onclick="loadYouTube()"
+                    >
+                        <img
+                            src="https://img.youtube.com/vi/O4-BSLVLJRM/maxresdefault.jpg"
+                            alt="Traffic Buddy Official Video"
+                        />
+                        <div class="yt-overlay">
+                            <div class="yt-play">
+                                <svg
+                                    class="w-9 h-9 text-white ml-1"
+                                    fill="white"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                            </div>
+                            <span
+                                class="text-white text-sm font-semibold tracking-wide"
+                                >▶ Watch the Official Traffic Buddy Video</span
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Links Grid (2x2) -->
+                <div class="grid md:grid-cols-2 gap-5 mb-8 reveal">
+                    <!-- News 1: Official Govt -->
+                    <a
+                        class="news-card"
+                        href="https://pcpc.gov.in/initiatives/685920024d4b585fc58db4a5"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <div class="news-source">Official Government</div>
+                        <div
+                            class="font-poppins font-bold text-slate-800 text-base"
+                        >
+                            Traffic Buddy - Official PCPC Initiative
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            The official Government of Maharashtra, Pimpri
+                            Chinchwad Police Commission page recognizing Traffic
+                            Buddy as a flagship Smart City initiative.
+                        </p>
+                        <span class="text-blue-600 text-sm font-bold mt-auto"
+                            >View Page →</span
+                        >
+                    </a>
+
+                    <!-- News 2: Lokmat -->
+                    <a
+                        class="news-card"
+                        href="https://www.lokmat.com/pimpri-chinchwad/pimpari-chinchwad-unruly-drivers-vigilant-citizens-are-now-watching-you-a-a1008/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <div class="news-source">Lokmat</div>
+                        <div
+                            class="font-poppins font-bold text-slate-800 text-base"
+                        >
+                            Pimpri-Chinchwad: Unruly Drivers, Vigilant Citizens
+                            Are Now Watching You
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            Lokmat covers how Traffic Buddy is enabling citizens
+                            to become the 'eyes and ears' of Pimpri Chinchwad
+                            traffic police.
+                        </p>
+                        <span class="text-blue-600 text-sm font-bold mt-auto"
+                            >Read Article →</span
+                        >
+                    </a>
+
+                    <!-- News 3: PunekarNews -->
+                    <a
+                        class="news-card"
+                        href="https://www.punekarnews.in/pune-traffic-buddy-initiative-in-pimpri-chinchwad-empowers-residents-as-polices-eyes-and-ears/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <div class="news-source">Punekarnews</div>
+                        <div
+                            class="font-poppins font-bold text-slate-800 text-base"
+                        >
+                            Traffic Buddy Empowers Residents as Police's Eyes
+                            and Ears
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            PunekarNews reports on how the Traffic Buddy
+                            initiative is transforming citizen-police relations
+                            in Pimpri Chinchwad.
+                        </p>
+                        <span class="text-blue-600 text-sm font-bold mt-auto"
+                            >Read Article →</span
+                        >
+                    </a>
+
+                    <!-- News 4: Instagram -->
+                    <a
+                        class="news-card"
+                        href="https://www.instagram.com/p/DIhDyTnIcQ4/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <div class="news-source">Instagram · @PCPC</div>
+                        <div
+                            class="font-poppins font-bold text-slate-800 text-base"
+                        >
+                            Official Traffic Buddy Launch Post
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            The official Pimpri Chinchwad Police Instagram post
+                            announcing the Traffic Buddy initiative to the
+                            public.
+                        </p>
+                        <span class="text-blue-600 text-sm font-bold mt-auto"
+                            >View Post →</span
+                        >
+                    </a>
+                </div>
+
+                <!-- LinkedIn Post Card (full width, indigo bg) -->
+                <div
+                    class="bg-indigo-50 border border-indigo-200 rounded-2xl p-8 reveal"
+                >
+                    <div class="flex items-start gap-5">
+                        <!-- LinkedIn Icon -->
+                        <div
+                            class="flex-shrink-0 w-12 h-12 bg-[#0077b5] rounded-xl flex items-center justify-center"
+                        >
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="white"
+                                class="w-6 h-6"
+                            >
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <div
+                                class="font-poppins font-bold text-slate-800 text-lg mb-1"
+                            >
+                                Developer's LinkedIn Post
+                            </div>
+                            <div class="text-sm text-slate-500 mb-4">
+                                by Shripad Khandare, Lead Developer &amp;
+                                Backend Architect
+                            </div>
+                            <blockquote
+                                class="border-l-4 border-indigo-300 pl-4 text-slate-600 italic text-sm leading-relaxed mb-5"
+                            >
+                                "Every now and then, a project comes along that
+                                reminds you why you got into technology in the
+                                first place. Traffic Buddy is that project for
+                                me. Building a system that empowers 13,000+
+                                citizens to directly engage with law enforcement
+                                - using nothing but WhatsApp - has been the most
+                                rewarding work of my career. Honoured to have
+                                been felicitated by the Chief Minister of
+                                Maharashtra, Mr. Devendra Fadnavis Ji, for this
+                                initiative. Grateful to DCP Bapu Bangar Sir, Dr.
+                                Mahesh Goudar Sir, Dr. Vaishali Wangikar Ma'am,
+                                and Yash Gunjal for making this journey
+                                possible."
+                            </blockquote>
+                            <a
+                                href="https://www.linkedin.com/posts/shripad-khandare-39a2a2203_%F0%9D%90%84%F0%9D%90%AF%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%B2-%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%B0-%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9F-%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%A7-%F0%9D%90%9A-ugcPost-7341458433130311680-S7nY?utm_source=share&utm_medium=member_desktop&rcm=ACoAADPVgaYB7AW8pSTU8NH41JQvUTzn75LDI4c"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 bg-[#0077b5] hover:bg-[#005885] text-white text-sm font-bold px-5 py-2.5 rounded-xl transition-colors"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                Read Post on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 10 - TEAM
+  ====================================================================== -->
+        <section id="team" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge">👥 The People</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        The Team Behind Traffic Buddy
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        A collaboration between Pimpri Chinchwad Police, MIT
+                        Academy of Engineering, and a dedicated group of
+                        engineers.
+                    </p>
+                </div>
+
+                <!-- THE VISIONARIES -->
+                <div class="bg-blue-50 rounded-2xl p-8 mb-8 reveal">
+                    <h3
+                        class="font-poppins font-bold text-xl text-slate-700 mb-6"
+                    >
+                        🎯 The Visionaries
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-6 max-w-2xl">
+                        <!-- DCP Bapu Bangar -->
+                        <div class="team-card">
+                            <div class="team-avatar av-amber">BB</div>
+                            <div
+                                class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-1"
+                            >
+                                Project Ideator &amp; Initiator
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                DCP Bapu Bangar
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Deputy Commissioner of Police, Pimpri Chinchwad
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                The visionary officer whose idea to leverage
+                                WhatsApp for public reporting sparked the entire
+                                Traffic Buddy initiative.
+                            </p>
+                        </div>
+
+                        <!-- CP Vinoy Choubey -->
+                        <div class="team-card">
+                            <div class="team-avatar av-amber">VC</div>
+                            <div
+                                class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-1"
+                            >
+                                Institutional Support
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                CP Vinoy Choubey IPS
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Commissioner of Police, Pimpri Chinchwad
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Provided full institutional support and backing
+                                from the Pimpri Chinchwad Police Commissioner.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ACADEMIC LEADERSHIP -->
+                <div class="bg-indigo-50 rounded-2xl p-8 mb-8 reveal">
+                    <h3
+                        class="font-poppins font-bold text-xl text-slate-700 mb-6"
+                    >
+                        🎓 Academic Leadership
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-6 max-w-2xl">
+                        <!-- Dr. Mahesh Goudar -->
+                        <div class="team-card">
+                            <div class="team-avatar av-purple">MG</div>
+                            <div
+                                class="text-xs font-bold text-purple-600 uppercase tracking-wider mb-1"
+                            >
+                                Initiative Champion
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Dr. Mahesh Goudar
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Director, MIT Academy of Engineering, Pune
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Championed the project from the academic side,
+                                bringing institutional resources and connecting
+                                the technical team with the police department.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/mahesh-goudar-68840a28/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+
+                        <!-- Dr. Vaishali Wangikar -->
+                        <div class="team-card">
+                            <div class="team-avatar av-purple">VW</div>
+                            <div
+                                class="text-xs font-bold text-purple-600 uppercase tracking-wider mb-1"
+                            >
+                                Chief Mentor &amp; Project Guide
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Dr. Vaishali Wangikar
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                HOD, CSE (Data Science), MIT-AOE | Associate
+                                Professor
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Guided, supervised and mentored the entire
+                                technical development. Her expertise shaped the
+                                architecture decisions and quality of the
+                                platform.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/dr-vaishali-wangikar-8a31a219/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CORE DEVELOPMENT TEAM -->
+                <div class="bg-green-50 rounded-2xl p-8 mb-8 reveal">
+                    <h3
+                        class="font-poppins font-bold text-xl text-slate-700 mb-6"
+                    >
+                        ⚙️ Core Development Team
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-6 max-w-2xl">
+                        <!-- Shripad Khandare -->
+                        <div class="team-card">
+                            <div class="team-avatar av-green">SK</div>
+                            <div
+                                class="text-xs font-bold text-green-700 uppercase tracking-wider mb-1"
+                            >
+                                Lead Developer &amp; Backend Architect
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Shripad Khandare
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Full Stack Engineer
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Designed and built the complete backend
+                                architecture, REST APIs, database schema,
+                                integrations (Twilio, Cloudflare R2, JWT), and
+                                managed all technical decisions and deployment.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/shripad-khandare-39a2a2203/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+
+                        <!-- Yash Gunjal -->
+                        <div class="team-card">
+                            <div class="team-avatar av-green">YG</div>
+                            <div
+                                class="text-xs font-bold text-green-700 uppercase tracking-wider mb-1"
+                            >
+                                Project Coordinator &amp; Police Liaison
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Yash Gunjal
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Technical Coordinator
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Bridged the gap between the technical team and
+                                the police department. Managed third-party
+                                service coordination, optimal algorithmic
+                                suggestions, and overall project management.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/yash-gunjal-5b728125b/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXTENDED TEAM -->
+                <div class="bg-amber-50 rounded-2xl p-8 reveal">
+                    <h3
+                        class="font-poppins font-bold text-xl text-slate-700 mb-6"
+                    >
+                        🌟 Extended Team
+                    </h3>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Paras Satpute -->
+                        <div class="team-card">
+                            <div class="team-avatar av-amber">PS</div>
+                            <div
+                                class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-1"
+                            >
+                                UI/UX Lead
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Paras Satpute
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Frontend Designer
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Led UI/UX enhancements of the platform.
+                                Currently active in ongoing maintenance and
+                                support.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/paras-satpute-9ba059266/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+
+                        <!-- Yashraj Ghule -->
+                        <div class="team-card">
+                            <div class="team-avatar av-amber">YG</div>
+                            <div
+                                class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-1"
+                            >
+                                Current Project Lead
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Yashraj Ghule
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Fullstack Developer
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Took over as current lead after deployment.
+                                Continues to maintain and evolve the platform.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/yashraj221b/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+
+                        <!-- Devesh Patil -->
+                        <div class="team-card">
+                            <div class="team-avatar av-amber">DP</div>
+                            <div
+                                class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-1"
+                            >
+                                Support
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Devesh Patil
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Junior Developer
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Contributed during the final phase of the
+                                project.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/devesh-patil-15b72b273/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+
+                        <!-- Raviraj Sonar -->
+                        <div class="team-card">
+                            <div class="team-avatar av-amber">RS</div>
+                            <div
+                                class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-1"
+                            >
+                                Support
+                            </div>
+                            <h4
+                                class="font-poppins font-bold text-slate-800 text-base mb-0.5"
+                            >
+                                Raviraj Sonar
+                            </h4>
+                            <div class="text-xs text-slate-500 mb-3">
+                                Junior Developer
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Contributed during the final phase of the
+                                project.
+                            </p>
+                            <a
+                                href="https://www.linkedin.com/in/raviraj-sonar-4b5574370/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="linkedin-btn"
+                            >
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="w-4 h-4"
+                                >
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    />
+                                </svg>
+                                LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       TECH DIVIDER
+  ====================================================================== -->
+        <div class="tech-divider">
+            <div class="relative z-10 max-w-3xl mx-auto">
+                <div
+                    class="text-blue-400 text-xs font-bold tracking-widest uppercase mb-4"
+                >
+                    ⚡ For the Technically Curious
+                </div>
+                <h2
+                    class="font-poppins font-extrabold text-3xl sm:text-4xl text-white mb-4"
+                >
+                    The Engineering Story
+                </h2>
+                <p class="text-slate-400 text-base mb-8 leading-relaxed">
+                    A deep dive into the architecture, stack, and clever
+                    solutions that power Traffic Buddy under the hood.
+                </p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <span class="tech-pill">Node.js</span>
+                    <span class="tech-pill green-pill">React</span>
+                    <span class="tech-pill purple-pill">MongoDB</span>
+                    <span class="tech-pill amber-pill">Twilio</span>
+                    <span class="tech-pill">Cloudflare R2</span>
+                    <span class="tech-pill green-pill">JWT</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- =====================================================================
+       SECTION 11 - TECHNICAL ARCHITECTURE
+  ====================================================================== -->
+        <section id="technical" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge">🏗️ Architecture</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        The Technical Stack
+                    </h2>
+                    <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                        Built for real-world scale, security, and reliability.
+                        Every technology was chosen to solve a specific problem.
+                    </p>
+                </div>
+
+                <!-- Two-col arch blocks -->
+                <div class="grid md:grid-cols-2 gap-8 mb-14">
+                    <!-- LEFT: Backend -->
+                    <div class="arch-block reveal from-left">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="text-2xl">⚙️</span>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 text-lg"
+                            >
+                                Backend - Node.js + Express
+                            </h3>
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-4">
+                            The central nervous system of Traffic Buddy. Handles
+                            all REST APIs, WhatsApp webhook processing,
+                            geospatial routing, and database operations.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 mb-5">
+                            <span class="tech-pill text-xs px-3 py-1"
+                                >Node.js</span
+                            >
+                            <span class="tech-pill text-xs px-3 py-1"
+                                >Express.js</span
+                            >
+                            <span class="tech-pill green-pill text-xs px-3 py-1"
+                                >MongoDB + Mongoose</span
+                            >
+                            <span class="tech-pill amber-pill text-xs px-3 py-1"
+                                >JWT Auth</span
+                            >
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-green-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >MongoDB</strong
+                                    >
+                                    with Mongoose - complex relational data and
+                                    <code
+                                        class="bg-slate-100 px-1.5 py-0.5 rounded text-xs font-mono"
+                                        >2dsphere</code
+                                    >
+                                    geospatial indexes for 14 division boundary
+                                    polygons (GeoJSON)</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-green-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >Twilio API</strong
+                                    >
+                                    - deeply integrated for sending/receiving
+                                    WhatsApp messages and OTP verification</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-green-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >Cloudflare R2</strong
+                                    >
+                                    (S3-compatible) - secure storage for
+                                    thousands of high-res evidence photos</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-green-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >Nodemailer</strong
+                                    >
+                                    - automated HTML email forwarding to
+                                    external municipal departments (PWD,
+                                    NHAI)</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-green-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >JWT + Single-Use Links</strong
+                                    >
+                                    - short-lived cryptographic upload links
+                                    with TTL expiry prevent spam</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- RIGHT: Frontend -->
+                    <div class="arch-block amber-top reveal from-right">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="text-2xl">🖥️</span>
+                            <h3
+                                class="font-poppins font-bold text-slate-800 text-lg"
+                            >
+                                Frontend - React + Vite
+                            </h3>
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-4">
+                            The police admin portal - built for high-stress
+                            environments with instant analytics and clear data
+                            views for officers.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 mb-5">
+                            <span class="tech-pill green-pill text-xs px-3 py-1"
+                                >React</span
+                            >
+                            <span class="tech-pill text-xs px-3 py-1"
+                                >Vite</span
+                            >
+                            <span class="tech-pill text-xs px-3 py-1"
+                                >Tailwind CSS</span
+                            >
+                            <span
+                                class="tech-pill purple-pill text-xs px-3 py-1"
+                                >Framer Motion</span
+                            >
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-amber-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >React + Vite</strong
+                                    >
+                                    - fast, component-based UI with hot module
+                                    replacement</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-amber-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >Tailwind CSS</strong
+                                    >
+                                    - utility-first styling for consistent,
+                                    responsive design</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-amber-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >Framer Motion</strong
+                                    >
+                                    - fluid transitions reducing cognitive load
+                                    for operators</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-amber-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >Recharts</strong
+                                    >
+                                    - interactive pie charts, line graphs,
+                                    heatmaps (resolution time, infractions by
+                                    division, daily trends)</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-amber-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >React Router + Contexts</strong
+                                    >
+                                    - auth and division data management</span
+                                >
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span
+                                    class="text-amber-500 font-bold flex-shrink-0 mt-0.5"
+                                    >›</span
+                                >
+                                <span
+                                    ><strong class="text-slate-800"
+                                        >xlsx library</strong
+                                    >
+                                    - export filtered reports to Excel for
+                                    official records</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- System Flow Diagram -->
+                <div class="reveal">
+                    <h3
+                        class="font-poppins font-bold text-lg text-slate-700 mb-6 text-center"
+                    >
+                        System Architecture Flow
+                    </h3>
+                    <div
+                        class="bg-slate-50 border border-slate-200 rounded-2xl p-6 md:p-10 overflow-x-auto"
+                    >
+                        <!-- Row 1: Main data flow -->
+                        <div
+                            class="flex flex-wrap items-center justify-center gap-2 mb-6"
+                        >
+                            <div
+                                class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-center shadow-sm min-w-[140px]"
+                            >
+                                <div class="text-lg mb-1">📱</div>
+                                Citizens via WhatsApp
+                            </div>
+                            <svg
+                                class="w-6 h-4 text-slate-400 flex-shrink-0"
+                                fill="none"
+                                viewBox="0 0 24 16"
+                            >
+                                <path
+                                    d="M0 8h20M14 2l6 6-6 6"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <div
+                                class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-center shadow-sm min-w-[120px]"
+                            >
+                                <div class="text-lg mb-1">📞</div>
+                                Twilio API
+                            </div>
+                            <svg
+                                class="w-6 h-4 text-slate-400 flex-shrink-0"
+                                fill="none"
+                                viewBox="0 0 24 16"
+                            >
+                                <path
+                                    d="M0 8h20M14 2l6 6-6 6"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <div
+                                class="bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 text-sm font-bold text-center shadow-sm min-w-[160px] text-blue-800"
+                            >
+                                <div class="text-lg mb-1">⚙️</div>
+                                Node.js + Express<br /><span
+                                    class="font-normal text-xs text-blue-600"
+                                    >Backend API</span
+                                >
+                            </div>
+                            <svg
+                                class="w-6 h-4 text-slate-400 flex-shrink-0"
+                                fill="none"
+                                viewBox="0 0 24 16"
+                            >
+                                <path
+                                    d="M0 8h20M14 2l6 6-6 6"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <div
+                                class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-center shadow-sm min-w-[120px]"
+                            >
+                                <div class="text-lg mb-1">🍃</div>
+                                MongoDB Atlas
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Services hanging off backend -->
+                        <div class="flex justify-center mb-1">
+                            <div class="w-0.5 h-6 bg-slate-300"></div>
+                        </div>
+                        <div
+                            class="flex flex-wrap items-center justify-center gap-3 mb-1"
+                        >
+                            <div
+                                class="bg-white border border-orange-200 rounded-xl px-4 py-3 text-sm font-semibold text-center shadow-sm min-w-[120px]"
+                            >
+                                <div class="text-lg mb-1">☁️</div>
+                                Cloudflare R2
+                            </div>
+                            <div
+                                class="bg-white border border-purple-200 rounded-xl px-4 py-3 text-sm font-semibold text-center shadow-sm min-w-[110px]"
+                            >
+                                <div class="text-lg mb-1">🔑</div>
+                                JWT Auth
+                            </div>
+                            <div
+                                class="bg-white border border-green-200 rounded-xl px-4 py-3 text-sm font-semibold text-center shadow-sm min-w-[120px]"
+                            >
+                                <div class="text-lg mb-1">✉️</div>
+                                Nodemailer
+                            </div>
+                        </div>
+                        <div class="flex justify-center mb-1">
+                            <div class="w-0.5 h-6 bg-slate-300"></div>
+                        </div>
+
+                        <!-- Row 3: React Dashboard -->
+                        <div class="flex justify-center mb-1">
+                            <div
+                                class="bg-green-50 border border-green-200 rounded-xl px-6 py-3 text-sm font-bold text-center shadow-sm min-w-[200px] text-green-800"
+                            >
+                                <div class="text-lg mb-1">🖥️</div>
+                                React Admin Dashboard
+                            </div>
+                        </div>
+                        <div class="flex justify-center mb-1">
+                            <div class="w-0.5 h-6 bg-slate-300"></div>
+                        </div>
+
+                        <!-- Row 4: Admin roles -->
+                        <div class="flex flex-wrap justify-center gap-4">
+                            <div
+                                class="bg-white border border-slate-200 rounded-xl px-5 py-3 text-xs font-semibold text-center shadow-sm text-slate-700"
+                            >
+                                🛡️ Main Admin
+                            </div>
+                            <div
+                                class="bg-white border border-slate-200 rounded-xl px-5 py-3 text-xs font-semibold text-center shadow-sm text-slate-700"
+                            >
+                                👮 Division Officers (×14)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 12 - CHALLENGES
+  ====================================================================== -->
+        <section id="challenges" class="py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <div class="section-badge amber">⚡ Engineering</div>
+                    <h2 class="section-title text-4xl md:text-5xl mb-4">
+                        Technical Challenges &amp; Clever Solutions
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-7">
+                    <!-- Challenge 1 -->
+                    <div class="challenge-card reveal">
+                        <div class="text-3xl mb-3">🖼️</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-3"
+                        >
+                            The Heavy Image Problem
+                        </h3>
+
+                        <div
+                            class="inline-flex items-center gap-2 bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-2"
+                        >
+                            ⚠️ Challenge
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-2">
+                            Citizens upload photos from modern smartphones often
+                            exceeding 10–15MB. Uploading over unstable mobile
+                            networks caused timeouts and inflated cloud storage
+                            costs.
+                        </p>
+
+                        <div class="solution-badge">✅ Solution</div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Implemented a
+                            <strong class="text-slate-800"
+                                >Dual-Layer Compression Strategy</strong
+                            >.<br />
+                            <em>Client-Side:</em> An HTML5 Canvas script scales
+                            and compresses the image dynamically to under 4MB
+                            with a real-time progress bar - before it even
+                            leaves the user's device.<br />
+                            <em>Server-Side:</em> The Node.js backend uses the
+                            <code
+                                class="bg-slate-100 px-1 py-0.5 rounded text-xs font-mono"
+                                >sharp</code
+                            >
+                            library to further optimize to a lightweight JPEG
+                            before storing in Cloudflare R2.
+                        </p>
+                    </div>
+
+                    <!-- Challenge 2 -->
+                    <div class="challenge-card reveal">
+                        <div class="text-3xl mb-3">🗺️</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-3"
+                        >
+                            The Jurisdiction Routing Problem
+                        </h3>
+
+                        <div
+                            class="inline-flex items-center gap-2 bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-2"
+                        >
+                            ⚠️ Challenge
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-2">
+                            How do we ensure a report from "Wakad" goes to the
+                            Wakad division officers, while a report from
+                            "Bhosari" goes to Bhosari - automatically and
+                            accurately?
+                        </p>
+
+                        <div class="solution-badge">✅ Solution</div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            MongoDB stores GeoJSON polygons for all 14 traffic
+                            division boundaries, indexed with
+                            <code
+                                class="bg-slate-100 px-1 py-0.5 rounded text-xs font-mono"
+                                >2dsphere</code
+                            >. On submission, the user's GPS coordinates are
+                            cross-referenced against these polygons using a
+                            geospatial query - automatically routing the ticket
+                            to the correct dashboard and notifying the assigned
+                            officers.
+                        </p>
+                    </div>
+
+                    <!-- Challenge 3 -->
+                    <div class="challenge-card reveal">
+                        <div class="text-3xl mb-3">🔒</div>
+                        <h3
+                            class="font-poppins font-bold text-slate-800 text-lg mb-3"
+                        >
+                            Link Security &amp; Spam Prevention
+                        </h3>
+
+                        <div
+                            class="inline-flex items-center gap-2 bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-2"
+                        >
+                            ⚠️ Challenge
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-2">
+                            Preventing malicious users from stockpiling upload
+                            links or flooding the server with spam submissions.
+                        </p>
+
+                        <div class="solution-badge">✅ Solution</div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Created a
+                            <code
+                                class="bg-slate-100 px-1 py-0.5 rounded text-xs font-mono"
+                                >ReportLink</code
+                            >
+                            schema with a
+                            <strong class="text-slate-800"
+                                >TTL (Time-To-Live) MongoDB index</strong
+                            >. Links expire automatically after 5 minutes OR are
+                            immediately invalidated after a single successful
+                            use. Client-side errors during upload are securely
+                            logged back to the server for health monitoring,
+                            without exposing any backend details.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       SECTION 13 - CONFIDENTIALITY
+  ====================================================================== -->
+        <section class="py-24 bg-white">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 reveal">
+                <div class="conf-card">
+                    <div class="text-4xl mb-4 text-center">🔒</div>
+                    <h3
+                        class="font-poppins font-bold text-xl text-slate-800 mb-5 text-center"
+                    >
+                        Application Screenshots &amp; Source Code - Confidential
+                    </h3>
+
+                    <div
+                        class="space-y-4 text-slate-600 text-sm leading-relaxed"
+                    >
+                        <p>
+                            In respect of our agreements with the
+                            <strong class="text-slate-800"
+                                >Pimpri Chinchwad Police Department</strong
+                            >
+                            and the sensitive nature of this law enforcement
+                            platform, screenshots of the application interface
+                            and the complete source code cannot be shared
+                            publicly.
+                        </p>
+                        <p>
+                            This platform handles live citizen reports and real
+                            police data. Publicly sharing interface details or
+                            implementation specifics could compromise the
+                            security posture of an active government system.
+                        </p>
+                        <p>
+                            We appreciate your understanding. The technical
+                            details shared above are sufficient to convey the
+                            architecture and engineering decisions behind
+                            Traffic Buddy.
+                        </p>
+                    </div>
+
+                    <div class="mt-6 flex justify-center">
+                        <div
+                            class="inline-flex items-center gap-2 bg-amber-100 text-amber-800 border border-amber-300 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wide"
+                        >
+                            🛡️ Security &amp; Confidentiality Commitment
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+        <footer class="py-16 border-t border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Top Row -->
+                <div class="grid md:grid-cols-3 gap-10 mb-10">
+                    <!-- Left: Branding -->
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="text-2xl">🚦</span>
+                            <span
+                                class="font-poppins font-extrabold text-white text-lg"
+                                >Traffic Buddy</span
+                            >
+                        </div>
+                        <p class="text-sm leading-relaxed mb-1">
+                            A Pimpri Chinchwad Police Initiative
+                        </p>
+                        <p class="text-xs text-slate-500">
+                            Built by Shripad Khandare &nbsp;·&nbsp; MIT Academy
+                            of Engineering, Pune
+                        </p>
+                    </div>
+
+                    <!-- Middle: Quick Links -->
+                    <div>
+                        <div
+                            class="text-white font-semibold text-sm mb-4 uppercase tracking-wider"
+                        >
+                            Quick Links
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <a
+                                href="#story"
+                                class="text-sm hover:text-white transition-colors"
+                                >Story</a
+                            >
+                            <a
+                                href="#how-it-works"
+                                class="text-sm hover:text-white transition-colors"
+                                >How It Works</a
+                            >
+                            <a
+                                href="#impact"
+                                class="text-sm hover:text-white transition-colors"
+                                >Impact</a
+                            >
+                            <a
+                                href="#recognition"
+                                class="text-sm hover:text-white transition-colors"
+                                >Recognition</a
+                            >
+                            <a
+                                href="#media"
+                                class="text-sm hover:text-white transition-colors"
+                                >Media</a
+                            >
+                            <a
+                                href="#technical"
+                                class="text-sm hover:text-white transition-colors"
+                                >Technical</a
+                            >
+                            <a
+                                href="#team"
+                                class="text-sm hover:text-white transition-colors"
+                                >Team</a
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Right: Official Links -->
+                    <div>
+                        <div
+                            class="text-white font-semibold text-sm mb-4 uppercase tracking-wider"
+                        >
+                            Official Links
+                        </div>
+                        <div class="flex flex-col gap-2.5">
+                            <a
+                                href="https://pcpc.gov.in/initiatives/685920024d4b585fc58db4a5"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-white transition-colors"
+                            >
+                                <span>🏛️</span> PCPC Official Page
+                            </a>
+                            <a
+                                href="https://www.lokmat.com/pimpri-chinchwad/pimpari-chinchwad-unruly-drivers-vigilant-citizens-are-now-watching-you-a-a1008/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-white transition-colors"
+                            >
+                                <span>📰</span> Lokmat Article
+                            </a>
+                            <a
+                                href="https://www.punekarnews.in/pune-traffic-buddy-initiative-in-pimpri-chinchwad-empowers-residents-as-polices-eyes-and-ears/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-white transition-colors"
+                            >
+                                <span>📰</span> PunekarNews Article
+                            </a>
+                            <a
+                                href="https://www.instagram.com/p/DIhDyTnIcQ4/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-white transition-colors"
+                            >
+                                <span>📸</span> Instagram Post
+                            </a>
+                            <a
+                                href="https://www.linkedin.com/in/shripad-khandare-39a2a2203/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-white transition-colors"
+                            >
+                                <span>💼</span> Developer's LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Bar -->
+                <div class="border-t border-slate-800 pt-7 text-center">
+                    <p class="text-xs text-slate-500 leading-relaxed">
+                        © 2025 Traffic Buddy Initiative &nbsp;·&nbsp; Government
+                        of Maharashtra.<br />
+                        Built with ❤️ for public safety.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- =====================================================================
+       JAVASCRIPT
+  ====================================================================== -->
+        <script>
+            // ── Mobile menu ────────────────────────────────────────────────────────
+            document
+                .getElementById("mob-btn")
+                .addEventListener("click", function () {
+                    document
+                        .getElementById("mob-menu")
+                        .classList.toggle("hidden");
+                });
+            document.querySelectorAll("#mob-menu a").forEach((link) => {
+                link.addEventListener("click", () =>
+                    document.getElementById("mob-menu").classList.add("hidden"),
+                );
+            });
+
+            // ── Carousel init ──────────────────────────────────────────────────────
+            function initCarousel(wrapperId, autoDelay) {
+                const wrapper = document.getElementById(wrapperId);
+                if (!wrapper) return;
+                const slides = wrapper.querySelectorAll(".c-slide");
+                const dots = wrapper.querySelectorAll(".c-dot");
+                let cur = 0,
+                    timer;
+
+                function goTo(n) {
+                    slides[cur].classList.remove("active");
+                    dots[cur].classList.remove("active");
+                    cur = (n + slides.length) % slides.length;
+                    slides[cur].classList.add("active");
+                    dots[cur].classList.add("active");
+                }
+                function next() {
+                    goTo(cur + 1);
+                }
+                function prev() {
+                    goTo(cur - 1);
+                }
+
+                wrapper
+                    .querySelector(".c-next")
+                    .addEventListener("click", () => {
+                        next();
+                        reset();
+                    });
+                wrapper
+                    .querySelector(".c-prev")
+                    .addEventListener("click", () => {
+                        prev();
+                        reset();
+                    });
+                dots.forEach((d, i) =>
+                    d.addEventListener("click", () => {
+                        goTo(i);
+                        reset();
+                    }),
+                );
+
+                function start() {
+                    timer = setInterval(next, autoDelay);
+                }
+                function reset() {
+                    clearInterval(timer);
+                    start();
+                }
+                start();
+            }
+
+            initCarousel("cm-carousel", 5000);
+            initCarousel("training-carousel", 4000);
+
+            // ── Counter animation ──────────────────────────────────────────────────
+            function animateCounter(el) {
+                if (el.dataset.animated) return;
+                el.dataset.animated = "true";
+                const target = parseInt(el.dataset.target);
+                const suffix = el.dataset.suffix || "";
+                const duration = 2000;
+                const steps = 60;
+                const increment = target / steps;
+                let current = 0;
+                const tick = setInterval(() => {
+                    current = Math.min(current + increment, target);
+                    el.textContent =
+                        Math.floor(current).toLocaleString() + suffix;
+                    if (current >= target) clearInterval(tick);
+                }, duration / steps);
+            }
+
+            // ── Scroll reveal + counter trigger ───────────────────────────────────
+            const revealObserver = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                            entry.target
+                                .querySelectorAll("[data-target]")
+                                .forEach(animateCounter);
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                },
+                { threshold: 0.08 },
+            );
+
+            document
+                .querySelectorAll(".reveal")
+                .forEach((el) => revealObserver.observe(el));
+
+            // ── Counter observer for elements outside reveal wrappers ──────────────
+            const counterObserver = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) animateCounter(entry.target);
+                    });
+                },
+                { threshold: 0.5 },
+            );
+
+            document
+                .querySelectorAll("[data-target]")
+                .forEach((el) => counterObserver.observe(el));
+
+            // ── YouTube lazy load ──────────────────────────────────────────────────
+            function loadYouTube() {
+                const wrap = document.getElementById("yt-container");
+                wrap.innerHTML =
+                    '<iframe src="https://www.youtube.com/embed/O4-BSLVLJRM?autoplay=1&rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border-radius:20px;border:none;"></iframe>';
+            }
+        </script>
+    </body>
+</html>
